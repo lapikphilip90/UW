@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UW Student</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f6f7;font:14px Arial,sans-serif;color:#292929}header{background:#4b2e83;color:white;padding:12px 22px;font-size:24px}header b{float:right;font-family:Georgia}aside{width:205px;padding:18px 12px;background:#f5f6f7}aside a{display:block;padding:9px;color:#333;text-decoration:none}aside a.active{background:#dddfe1}main{display:flex;max-width:1500px;margin:auto}article{flex:1;padding:20px;min-width:0}h1{font-size:23px;margin:0 0 12px}h2{font-size:19px;color:#82764d;margin:0 0 14px}section{background:white;border:1px solid #e1e1e1;padding:16px;margin-bottom:12px}a{color:#514080;text-decoration:none}a:hover{text-decoration:underline}.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.wide{grid-template-columns:2.3fr 1fr}.amount{float:right;font-weight:bold;font-size:19px}.links a{display:block;margin:6px 0;font-size:13px}small{color:#666}.demo{background:#eee8f5;padding:8px;text-align:center;font-size:12px}table{border-collapse:collapse;width:100%;table-layout:fixed}td,th{border:1px solid #ddd;padding:10px 3px;text-align:center;font-size:12px}td.course{background:#397b96;color:white}td.dark{background:#555;color:white}td.gold{background:#8d583d;color:white}td.green{background:#37694b;color:white}.coursebox{border-top:4px solid #397b96}.foot{background:#f1f1f1;text-align:center;padding:8px;margin:15px -16px -16px}@media(max-width:800px){aside{width:140px}.cols{grid-template-columns:1fr}}
+
+#tuitionModal {
+    width: 650px;
+    max-width: 90%;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+
+#tuitionModal::backdrop {
+    background: rgba(0,0,0,0.5);
+}
+
+#tuitionModal h2 {
+    color: #4B2E83;
+    font-size: 22px;
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #82764D;
+}
+
+.tuition-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tuition-table th,
+.tuition-table td {
+    padding: 12px 4px;
+    border: none;
+    text-align: left;
+}
+
+.tuition-table th:first-child,
+.tuition-table td:first-child {
+    width: 125px;
+    white-space: nowrap;
+}
+
+.tuition-table th:nth-child(2),
+.tuition-table td:nth-child(2) {
+    padding-left: 0;
+}
+
+.tuition-table th:last-child,
+.tuition-table td:last-child {
+    text-align: right;
+}
+
+.tuition-summary {
+    background: #f5f5f5;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.tuition-summary p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tuition-balance {
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+    font-weight: bold;
+}
+
+.tuition-balance span {
+    color: #287b42;
+    font-size: 20px;
+}
+
+.tuition-close {
+    float: right;
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.tuition-button {
+    background: #4B2E83;
+    color: white;
+    border: none;
+    padding: 9px 22px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+</style><header>MyUW <b>W</b></header><main><aside><a class="" href="home.html">Home</a><a class="" href="academics.html">Academics</a><a href="home.html">Husky Experience</a><a class="active" href="accounts.html">Accounts</a><a href="home.html">Notices</a><a href="profile.html">Profile</a><a href="home.html">Calendar</a><a href="home.html">UW Resources</a><hr><a href="index.html">Logout</a></aside><article><h1>Accounts</h1><div class="cols"><div><section class=""><h2>Tuition & Fees</h2><p>Amount Due<span class="amount">$0.00</span></p><div class="links"><a href="#" onclick="document.getElementById('tuitionModal').showModal(); return false;">Tuition Statement</a></div><h3>Financial Aid</h3><div class="links"><a href="https://example.com">Financial Aid Status</a></div><h3>Related</h3><div class="links"><a href="https://example.com">Financial Aid and Scholarships</a><a href="https://example.com">About Tuition</a><a href="https://example.com">Student Tax Information</a></div></section><section class=""><h2>Housing & Food Services</h2><b>Dining Balance</b><span class="amount">$0.00</span><div class="links"><a href="https://example.com">Explore campus housing & dining</a><a href="https://example.com">View UW housing guides</a><a href="https://example.com">Dates, deadlines and events</a><a href="https://example.com">Apply for housing and manage your account</a><a href="https://example.com">Contact HFS</a><a href="https://example.com">Submit a work order</a></div></section><section class=""><h2>Husky Card Eligibility</h2>Status <span class="amount">Student Eligible</span><div class="links"><a href="https://example.com">Visit Husky Card Services for more information</a></div></section></div><div><section class=""><h2>Husky Card Account</h2>Student Husky Account <span class="amount">$0.00</span><div class="links"><a href="https://example.com">Manage Husky account</a></div></section><section class=""><h2>Library Account</h2>Items out <span class="amount">0 items</span><div class="links"><a href="https://example.com">Access library account</a></div></section><section class=""><h2>U-Pass Membership</h2>Status <span class="amount">Current</span><div class="links"><a href="https://example.com">U-PASS not working?</a><a href="https://example.com">What is the U-PASS?</a></div></section><section class=""><h2>UW NetID</h2><div class="links"><a href="https://example.com">Manage UW NetID account</a><a href="https://example.com">Change UW NetID password</a><a href="https://example.com">Set account recovery options</a><a href="https://example.com">Manage two-factor authentication (2FA)</a></div></section></div></div></article></main>
+
+<dialog id="tuitionModal">
+
+    <button class="tuition-close"
+        onclick="document.getElementById('tuitionModal').close()">
+        &times;
+    </button>
+
+    <h2>Tuition Statement</h2>
+
+    <p style="color:#666; font-size:12px;">
+        Transaction History
+    </p>
+
+    <table class="tuition-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Nov 1, 2026</td>
+                <td>Graduate Tuition</td>
+                <td>$11,440.00</td>
+            </tr>
+
+            <tr>
+                <td>Nov 1, 2026</td>
+                <td>Graduate Campus Fee</td>
+                <td>$410.00</td>
+            </tr>
+
+            <tr>
+                <td>Nov 8, 2026</td>
+                <td>Payment</td>
+                <td>-$5,000.00</td>
+            </tr>
+
+            <tr>
+                <td>Nov 18, 2026</td>
+                <td>Payment</td>
+                <td>-$6,850.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="tuition-summary">
+
+        <p>
+            Total Tuition &amp; Fees
+            <strong>$11,850.00</strong>
+        </p>
+
+        <p>
+            Total Payments
+            <strong>$11,850.00</strong>
+        </p>
+
+        <p class="tuition-balance">
+            Outstanding Balance
+            <span>$0.00</span>
+        </p>
+
+    </div>
+
+    <div style="text-align:right; margin-top:20px;">
+        <button class="tuition-button"
+            onclick="document.getElementById('tuitionModal').close()">
+            Close
+        </button>
+    </div>
+
+</dialog>
+</html>
