@@ -92,7 +92,17 @@
     border-radius: 3px;
 }
 
-</style><header>MyUW <b>W</b></header><main><aside><a class="" href="home.html">Home</a><a class="" href="academics.html">Academics</a><a href="home.html">Husky Experience</a><a class="active" href="accounts.html">Accounts</a><a href="home.html">Notices</a><a href="profile.html">Profile</a><a href="home.html">Calendar</a><a href="home.html">UW Resources</a><hr><a href="index.html">Logout</a></aside><article><h1>Accounts</h1><div class="cols"><div><section class=""><h2>Tuition & Fees</h2><p>Amount Due<span class="amount">$0.00</span></p><div class="links"><a href="#" onclick="document.getElementById('tuitionModal').showModal(); return false;">Tuition Statement</a></div><h3>Financial Aid</h3><div class="links"><a href="https://example.com">Financial Aid Status</a></div><h3>Related</h3><div class="links"><a href="https://example.com">Financial Aid and Scholarships</a><a href="https://example.com">About Tuition</a><a href="https://example.com">Student Tax Information</a></div></section><section class=""><h2>Housing & Food Services</h2><b>Dining Balance</b><span class="amount">$0.00</span><div class="links"><a href="https://example.com">Explore campus housing & dining</a><a href="https://example.com">View UW housing guides</a><a href="https://example.com">Dates, deadlines and events</a><a href="https://example.com">Apply for housing and manage your account</a><a href="https://example.com">Contact HFS</a><a href="https://example.com">Submit a work order</a></div></section><section class=""><h2>Husky Card Eligibility</h2>Status <span class="amount">Student Eligible</span><div class="links"><a href="https://example.com">Visit Husky Card Services for more information</a></div></section></div><div><section class=""><h2>Husky Card Account</h2>Student Husky Account <span class="amount">$0.00</span><div class="links"><a href="https://example.com">Manage Husky account</a></div></section><section class=""><h2>Library Account</h2>Items out <span class="amount">0 items</span><div class="links"><a href="https://example.com">Access library account</a></div></section><section class=""><h2>U-Pass Membership</h2>Status <span class="amount">Current</span><div class="links"><a href="https://example.com">U-PASS not working?</a><a href="https://example.com">What is the U-PASS?</a></div></section><section class=""><h2>UW NetID</h2><div class="links"><a href="https://example.com">Manage UW NetID account</a><a href="https://example.com">Change UW NetID password</a><a href="https://example.com">Set account recovery options</a><a href="https://example.com">Manage two-factor authentication (2FA)</a></div></section></div></div></article></main>
+.tuition-table a {
+    color: #4B2E83;
+    text-decoration: underline;
+    font-weight: normal;
+}
+
+.tuition-table a:hover {
+    color: #82764D;
+}
+
+</style><header>MyUW <b>W</b></header><main><aside><a class="" href="home.html">Home</a><a class="" href="academics.html">Academics</a><a href="home.html">Husky Experience</a><a class="active" href="accounts.html">Accounts</a><a href="home.html">Notices</a><a href="profile.html">Profile</a><a href="home.html">Calendar</a><a href="home.html">UW Resources</a><hr><a href="index.html">Logout</a></aside><article><h1>Accounts</h1><div class="cols"><div><section class=""><h2>Tuition & Fees</h2><p>Amount Due<span class="amount">$0.00</span></p><div class="links"><a href="#" onclick="document.getElementById('tuitionModal').showModal(); return false;">Tuition Statement</a></div><h3>Financial Aid</h3><div class="links"><a href="https://www.washington.edu/financialaid" target="_blank" rel="noopener noreferrer">Financial Aid Status</a></div><h3>Related</h3><div class="links"><a href="https://www.washington.edu/financialaid" target="_blank" rel="noopener noreferrer">Financial Aid and Scholarships</a><a href="https://finance.uw.edu/sfs/tuition-fees/tuition-overview" target="_blank" rel="noopener noreferrer">About Tuition</a><a href="https://finance.uw.edu/sfs/scholarships-taxes/student-taxes" target="_blank" rel="noopener noreferrer">Student Tax Information</a></div></section><section class=""><h2>Housing & Food Services</h2><b>Dining Balance</b><span class="amount">$0.00</span><div class="links"><a href="https://www.washington.edu">Explore campus housing & dining</a><a href="https://www.washington.edu">View UW housing guides</a><a href="https://www.washington.edu">Dates, deadlines and events</a><a href="https://www.washington.edu">Apply for housing and manage your account</a><a href="https://www.washington.edu">Contact HFS</a><a href="https://www.washington.edu">Submit a work order</a></div></section><section class=""><h2>Husky Card Eligibility</h2>Status <span class="amount">Student Eligible</span><div class="links"><a href="https://www.washington.edu">Visit Husky Card Services for more information</a></div></section></div><div><section class=""><h2>Husky Card Account</h2>Student Husky Account <span class="amount">$0.00</span><div class="links"><a href="https://www.washington.edu">Manage Husky account</a></div></section><section class=""><h2>Library Account</h2>Items out <span class="amount">0 items</span><div class="links"><a href="https://www.washington.edu">Access library account</a></div></section><section class=""><h2>U-Pass Membership</h2>Status <span class="amount">Current</span><div class="links"><a href="https://www.washington.edu">U-PASS not working?</a><a href="https://www.washington.edu">What is the U-PASS?</a></div></section><section class=""><h2>UW NetID</h2><div class="links"><a href="https://www.washington.edu">Manage UW NetID account</a><a href="https://www.washington.edu">Change UW NetID password</a><a href="https://www.washington.edu">Set account recovery options</a><a href="https://www.washington.edu">Manage two-factor authentication (2FA)</a></div></section></div></div></article></main>
 
 <dialog id="tuitionModal">
 
@@ -103,9 +113,7 @@
 
     <h2>Tuition Statement</h2>
 
-    <p style="color:#666; font-size:12px;">
-        Transaction History
-    </p>
+    
 
     <table class="tuition-table">
         <thead>
@@ -117,30 +125,46 @@
         </thead>
 
         <tbody>
-            <tr>
-                <td>Nov 1, 2026</td>
-                <td>Graduate Tuition</td>
-                <td>$11,440.00</td>
-            </tr>
+    <tr>
+        <td>Nov 1, 2026</td>
+        <td>
+            <a href="campus-fee.png" onclick="printImage(this.href, 'Invoice'); return false;">
+                Graduate Tuition
+            </a>
+        </td>
+        <td>$11,440.00</td>
+    </tr>
 
-            <tr>
-                <td>Nov 1, 2026</td>
-                <td>Graduate Campus Fee</td>
-                <td>$410.00</td>
-            </tr>
+    <tr>
+        <td>Nov 1, 2026</td>
+        <td>
+            <a href="campus-fees.png" onclick="printImage(this.href, 'Invoice'); return false;">
+                Graduate Campus Fees
+            </a>
+        </td>
+        <td>$410.00</td>
+    </tr>
 
-            <tr>
-                <td>Nov 8, 2026</td>
-                <td>Payment</td>
-                <td>-$5,000.00</td>
-            </tr>
+    <tr>
+        <td>Nov 8, 2026</td>
+        <td>
+            <a href="payment1.png" onclick="printImage(this.href, 'Payment Receipt'); return false;">
+                Payment
+            </a>
+        </td>
+        <td>-$5,000.00</td>
+    </tr>
 
-            <tr>
-                <td>Nov 18, 2026</td>
-                <td>Payment</td>
-                <td>-$6,850.00</td>
-            </tr>
-        </tbody>
+    <tr>
+        <td>Nov 18, 2026</td>
+        <td>
+            <a href="payment2.png" onclick="printImage(this.href, 'Payment Receipt'); return false;">
+                Payment
+            </a>
+        </td>
+        <td>-$6,850.00</td>
+    </tr>
+</tbody>
     </table>
 
     <div class="tuition-summary">
@@ -170,4 +194,47 @@
     </div>
 
 </dialog>
+
+<script>
+function printImage(imagePath, documentTitle) {
+    const printWindow = window.open('', '_blank');
+
+    if (!printWindow) {
+        alert('Please allow pop-ups to print the image.');
+        return;
+    }
+
+    printWindow.document.write(`
+        <html>
+        <head>
+            <title>${documentTitle}</title>
+            <style>
+                body {
+                    margin: 0;
+                    text-align: center;
+                }
+
+                img {
+                    max-width: 100%;
+                    height: auto;
+                }
+
+                @page {
+                    size: A4 portrait;
+                    margin: 10mm;
+                }
+            </style>
+        </head>
+        <body>
+            
+            <img src="${imagePath}"
+                 onload="window.focus(); window.print();">
+        </body>
+        </html>
+    `);
+
+    printWindow.document.close();
+}
+</script>
+
 </html>
